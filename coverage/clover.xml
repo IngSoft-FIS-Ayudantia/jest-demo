@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1762200845270" clover="3.2.0">
+  <project timestamp="1762200845270" name="All files">
+    <metrics statements="11" coveredstatements="10" conditionals="4" coveredconditionals="3" methods="6" coveredmethods="6" elements="21" coveredelements="19" complexity="0" loc="11" ncloc="11" packages="1" files="1" classes="1"/>
+    <file name="pokemon.js" path="D:\Personal\Trabajo\Ayudantias\Semestre 2\Ejemplo Jest\src\domain\pokemon.js">
+      <metrics statements="11" coveredstatements="10" conditionals="4" coveredconditionals="3" methods="6" coveredmethods="6"/>
+      <line num="6" count="6" type="stmt"/>
+      <line num="7" count="6" type="stmt"/>
+      <line num="11" count="2" type="stmt"/>
+      <line num="15" count="2" type="stmt"/>
+      <line num="19" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="20" count="1" type="stmt"/>
+      <line num="21" count="1" type="cond" truecount="1" falsecount="1"/>
+      <line num="22" count="0" type="stmt"/>
+      <line num="24" count="1" type="stmt"/>
+      <line num="29" count="1" type="stmt"/>
+      <line num="33" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
